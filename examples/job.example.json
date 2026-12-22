@@ -1,0 +1,17 @@
+{
+  "variables": {
+    "Company": "示例科技有限公司",
+    "Job": "后端开发工程师",
+    "Base": "杭州",
+    "JobDescription": "负责业务系统的服务端开发与维护",
+    "Salary": "面谈，具体以面试沟通为准",
+    "FeedbackTime": "3 个工作日",
+    "Channel": "公司官网招聘页"
+  },
+  "timezone": "Asia/Shanghai",
+  "call_hours": {"start": "09:00", "end": "20:00", "weekdays": [0, 1, 2, 3, 4, 5]},
+  "max_people": 200,
+  "max_retries": 2,
+  "fail_streak": 5,
+  "dedup_hours": 24
+}

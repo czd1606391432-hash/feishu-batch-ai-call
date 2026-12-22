@@ -1,0 +1,23 @@
+# 密钥
+.env
+.env.*
+!.env.example
+
+# 名单、结果、状态文件（含手机号）
+.batchcall/
+*.csv
+*.xlsx
+*.xls
+!examples/*.example.csv
+*.rows.csv
+*.stop
+dial_log.jsonl
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.DS_Store

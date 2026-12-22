@@ -1,0 +1,3 @@
+# 运行只需要 Python 3.9+ 标准库，没有第三方依赖。
+# Windows 上没有系统时区库时，需要 tzdata 才能按 IANA 时区检查拨打时段：
+tzdata; platform_system == "Windows"
